@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./VARSHALI_Mini_Portfolio.gif" width="1000">
+<img src="./VARSHALI_Wide_Mini_Portfolio.gif" width="1000">
 </p>
 
 # 👋 Hi, I'm Varshali!
