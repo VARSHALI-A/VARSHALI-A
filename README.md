@@ -1,7 +1,3 @@
-<div align="center">
-<img src="./file_00000000911482088636749f24171a1b.gif" >
-</div>
-
 # 👋 Hi, I'm Varshali!
 
 ### Computer Science Student | Developer | Data Analytics Enthusiast
@@ -11,6 +7,9 @@
 </div>
 
 ---
+<div align="center">
+<img src="./file_00000000911482088636749f24171a1b.gif" >
+</div>
 
 ## 👩‍💻 About Me
 
