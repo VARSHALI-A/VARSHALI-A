@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varshali | Hacker Skills Terminal</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #0d1117;
+    color: #00ff7f;
+    font-family: 'Courier New', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.terminal {
+    width: 100%;
+    max-width: 750px;
+    background: #050505;
+    border: 1px solid #00ff7f;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #00ff4130;
+    overflow: hidden;
+}
+
+.header {
+    background: #1b1b1b;
+    padding: 15px;
+    border-bottom: 1px solid #00ff7f;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    display: inline-block;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.title {
+    margin-left: 10px;
+    color: #aaa;
+}
+
+.content {
+    padding: 25px;
+}
+
+h2 {
+    color: #00ff7f;
+}
+
+.typing {
+    overflow-wrap: anywhere;
+    line-height: 1.8;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    background: #081b0d;
+    border: 1px solid #00ff7f;
+    color: #00ff7f;
+    padding: 14px 10px;
+    font-family: inherit;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00ff7f;
+    color: black;
+    box-shadow: 0 0 12px #00ff7f;
+}
+
+.output {
+    margin-top: 25px;
+    padding: 20px;
+    border-left: 3px solid #00ff7f;
+    background: #101510;
+    min-height: 100px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.prompt {
+    color: #aaffaa;
+}
+
+.footer {
+    color: #555;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+@media(max-width: 450px) {
+    .content {
+        padding: 15px;
+    }
+
+    .buttons {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="terminal">
+
+    <div class="header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="title">varshali@developer:~</span>
+    </div>
+
+    <div class="content">
+
+        <h2>💻 TECHNICAL SKILLS TERMINAL</h2>
+
+        <div class="typing">
+            SYSTEM INITIALIZING...<br>
+            USER: VARSHALI<br>
+            ACCESS GRANTED ✓<br><br>
+            Welcome to my technical skills terminal!<br>
+            Select a command to explore my skills.
+        </div>
+
+        <div class="buttons">
+
+            <button onclick="showSkill('programming')">
+                ./programming
+            </button>
+
+            <button onclick="showSkill('web')">
+                ./web-dev
+            </button>
+
+            <button onclick="showSkill('database')">
+                ./database
+            </button>
+
+            <button onclick="showSkill('analytics')">
+                ./analytics
+            </button>
+
+            <button onclick="showSkill('tools')">
+                ./tools
+            </button>
+
+            <button onclick="showSkill('ai')">
+                ./ai-skills
+            </button>
+
+            <button onclick="showSkill('all')">
+                ls all-skills
+            </button>
+
+        </div>
+
+        <div class="output" id="output">
+            <span class="prompt">root@varshali:~$</span>
+            <br>
+            Waiting for command..._
+        </div>
+
+        <div class="footer">
+            Interactive Skills Explorer | Built with HTML, CSS & JavaScript
+        </div>
+
+    </div>
+</div>
+
+<script>
+
+function showSkill(skill) {
+
+    const output = document.getElementById("output");
+
+    const skills = {
+
+        programming:
+        "[PROGRAMMING]\n\nPython\nC\nC++\nJava Basics\n\nStatus: Learning & Practicing",
+
+        web:
+        "[WEB DEVELOPMENT]\n\nHTML\nCSS\nJavaScript\n\nStatus: Building Interactive Websites",
+
+        database:
+        "[DATABASE]\n\nMongoDB\n\nStatus: Database Fundamentals",
+
+        analytics:
+        "[DATA ANALYTICS]\n\nPower BI\nTableau\nExcel\n\nStatus: Data Analysis & Visualization",
+
+        tools:
+        "[DEVELOPER TOOLS]\n\nGit\nGitHub\nVS Code\n\nStatus: Project Development & Version Control",
+
+        ai:
+        "[ARTIFICIAL INTELLIGENCE]\n\nOllama\nLlama\nGenerative AI\n\nStatus: Exploring AI Technologies",
+
+        all:
+        "[ALL TECHNICAL SKILLS]\n\nPython | C | C++ | Java Basics\nHTML | CSS | JavaScript\nMongoDB\nPower BI | Tableau | Excel\nGit | GitHub | VS Code\nOllama | Llama | Generative AI"
+
+    };
+
+    output.innerHTML =
+    '<span class="prompt">root@varshali:~$</span> ' +
+    skill +
+    '<br><br>' +
+    skills[skill].replace(/\n/g, "<br>");
+
+}
+
+</script>
+
+</body>
+</html>
