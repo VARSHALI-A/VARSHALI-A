@@ -28,6 +28,9 @@
 🟢 Explore my skills in an interactive Hacker Terminal!
 
 [![Open Hacker Terminal](https://img.shields.io/badge/💻_Launch-Hacker_Terminal-00ff41?style=for-the-badge&logo=terminal)](https://varshali-a.github.io/VARSHALI-A/skills.html)
+
+---
+
 ## 📊 GitHub Statistics
 
 ![](https://github-readme-stats.vercel.app/api?username=VARSHALI-A&show_icons=true&theme=tokyonight)
