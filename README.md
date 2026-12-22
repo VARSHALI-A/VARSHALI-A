@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./file_000000000ba8820898938f08aa9f3224.gif" >
+<img src="./file_00000000911482088636749f24171a1b.gif" >
 </div>
 
 # 👋 Hi, I'm Varshali!
