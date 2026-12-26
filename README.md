@@ -43,7 +43,6 @@
   <h2> ⭐ Featured Projects</h2>
 </summary>
 
-<br>
 
 ### 💗 VKeeps App
 
