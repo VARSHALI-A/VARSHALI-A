@@ -30,162 +30,90 @@
 [![Open Hacker Terminal](https://img.shields.io/badge/💻_Launch-Hacker_Terminal-00ff41?style=for-the-badge&logo=terminal)](https://varshali-a.github.io/VARSHALI-A/skills.html)
 
 ---
-
- URL to QR Code Converter</h3>
-
-<p>
-A tool that converts website URLs into
-scannable QR codes quickly and easily.
-</p>
-
-<b>Tech Stack:</b> Python | QR Code
-
-<br><br>
-
-<a href="YOUR_PROJECT_LINK">🔗 View Project</a>
-
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td>
-
-<h3>🤖 Python AI Study Plan</h3>
-
-<p>
-An AI-based study planning project
-designed to organize learning activities.
-</p>
-
-<b>Tech Stack:</b> Python | Ollama | Llama
-
-<br><br>
-
-<a href="YOUR_PROJECT_LINK">🔗 View Project</a>
-
-</td>
-</tr>
-</table>
-
----
-
-<h2>🌐 Web Development</h2>
-
-<table width="100%">
-<tr>
-<td>
-
-<h3>🛒 Sample Shopping Page</h3>
-
-<p>
-A shopping webpage project focusing on
-clean layout and user-friendly design.
-</p>
-
-<b>Tech Stack:</b> HTML | CSS | JavaScript
-
-<br><br>
-
-<a href="YOUR_PROJECT_LINK">🔗 View Project</a>
-
-</td>
-</tr>
-</table>
-
----
-
-<h1 align="center">📂 MY PROJECTS</h1>
+<h1 align="center">📂 PROJECT SHOWCASE</h1>
 
 <p align="center">
-  <a href="#featured">⭐ Featured</a> &nbsp; | &nbsp;
-  <a href="#web">🌐 Web</a> &nbsp; | &nbsp;
-  <a href="#analytics">📊 Analytics</a>
+  Explore my work across different domains.
 </p>
 
 <hr>
 
-<!-- FEATURED PROJECTS -->
+<details>
+<summary>
+  <h2> ⭐ Featured Projects</h2>
+</summary>
 
-<h2 id="featured">⭐ Featured Projects</h2>
-
-<table width="100%">
-<tr><td>
+<br>
 
 ### 💗 VKeeps App
-Android application for a better digital experience.
 
-**Tech:** Android | Application Development
+More Than an App. A Better Digital Experience.
 
-[View Project →](YOUR_LINK)
+**Version:** 1.0.0 | Android Application
 
-</td></tr>
-</table>
+🔗 [View Project](YOUR_LINK)
 
-<table width="100%">
-<tr><td>
+---
 
 ### 🔗 URL to QR Code Converter
-Convert website URLs into scannable QR codes.
 
-**Tech:** Python | QR Code
+Convert website URLs into QR codes.
 
-[View Project →](YOUR_LINK)
+**Tech Stack:** Python | QR Code
 
-</td></tr>
-</table>
+🔗 [View Project](YOUR_LINK)
 
-<table width="100%">
-<tr><td>
+---
 
 ### 🤖 Python AI Study Plan
-AI-based study planning project.
 
-**Tech:** Python | Ollama | Llama
+A Python-based AI study planning project.
 
-[View Project →](YOUR_LINK)
+**Tech Stack:** Python | Ollama | Llama
 
-</td></tr>
-</table>
+🔗 [View Project](YOUR_LINK)
+
+</details>
 
 <hr>
 
-<!-- WEB DEVELOPMENT -->
+<details>
+<summary>
+  <h2> 🌐 Web Development</h2>
+</summary>
 
-<h2 id="web">🌐 Web Development</h2>
-
-<table width="100%">
-<tr><td>
+<br>
 
 ### 🛒 Sample Shopping Page
-A user-friendly shopping webpage.
 
-**Tech:** HTML | CSS | JavaScript
+A sample shopping webpage project.
 
-[View Project →](YOUR_LINK)
+**Tech Stack:** HTML | CSS | JavaScript
 
-</td></tr>
-</table>
+🔗 [View Project](YOUR_LINK)
+
+</details>
 
 <hr>
 
-<!-- ANALYTICS -->
+<details>
+<summary>
+  <h2> 📊 Data Analytics</h2>
+</summary>
 
-<h2 id="analytics">📊 Data Analytics</h2>
-
-<table width="100%">
-<tr><td>
+<br>
 
 ### 🎬 Netflix Data Analysis Dashboard
-Interactive Netflix data visualization dashboard.
 
-**Tech:** Power BI | DAX | Data Analytics
+An interactive Netflix data visualization and dashboard project.
 
-[View Project →](https://github.com/VARSHALI-A/Netflix-Data-Analysis-PowerBI)
+**Tech Stack:** Power BI | DAX | Data Analytics
 
-</td></tr>
-</table>
+🔗 [View Project](https://github.com/VARSHALI-A/Netflix-Data-Analysis-PowerBI)
+
+</details>
+
+<hr>
 
 ---
 
