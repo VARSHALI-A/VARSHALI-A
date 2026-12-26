@@ -114,7 +114,6 @@ An interactive Netflix data visualization and dashboard project.
 
 <hr>
 
----
 
 ## 📊 GitHub Statistics
 
