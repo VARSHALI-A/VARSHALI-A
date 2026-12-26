@@ -46,6 +46,7 @@ More Than an App. A Better Digital Experience.
 **Android Application | Version 1.0.0**
 
 [View Project →](YOUR_LINK)
+<hr>
 
 ### 🔗 URL to QR Code Converter
 Convert website URLs into QR codes.
@@ -53,6 +54,7 @@ Convert website URLs into QR codes.
 **Python | QR Code**
 
 [View Project →](YOUR_LINK)
+<hr>
 
 ### 🤖 Python AI Study Plan
 A Python-based AI study planning project.
