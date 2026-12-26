@@ -42,7 +42,7 @@
 
 <table>
 <tr>
-<td width="50%">
+<td width="33%">
 <h3>💗 VKeeps App</h3>
 <p>More Than an App. A Better Digital Experience.</p>
 <p>Version 1.0.0 | Android Application</p>
@@ -51,7 +51,7 @@ View Project →
 </a>
 </td>
 
-<td width="50%">
+<td width="33%">
 <h3>🔗 URL to QR Code Converter</h3>
 <p>Convert website URLs into QR codes.</p>
 <a href="https://github.com/VARSHALI-A/url---to---qr---converter">
@@ -61,7 +61,7 @@ View Project →
 </tr>
 
 <tr>
-<td colspan="2">
+<td width="33%">
 <h3>🤖 Python AI Study Plan</h3>
 <p>A Python-based AI study planning project.</p>
 <a href="YOUR_AI_REPO_LINK">
