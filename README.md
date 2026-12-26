@@ -35,9 +35,6 @@
 <p align="center">
   Explore my work across different domains.
 </p>
-
-<hr>
-
 <details>
 <summary>
   <h2> ⭐ Featured Projects</h2>
@@ -80,9 +77,7 @@ A Python-based AI study planning project.
 <summary>
   <h2> 🌐 Web Development</h2>
 </summary>
-
 <br>
-
 ### 🛒 Sample Shopping Page
 
 A sample shopping webpage project.
