@@ -30,57 +30,128 @@
 [![Open Hacker Terminal](https://img.shields.io/badge/💻_Launch-Hacker_Terminal-00ff41?style=for-the-badge&logo=terminal)](https://varshali-a.github.io/VARSHALI-A/skills.html)
 
 ---
-<h1 align="center">📂 MY PROJECTS</h1>
+<h1 align="center">📂 PROJECTS</h1>
+
+<p align="center">
+  Explore my projects across different domains.
+</p>
+
+---
 
 <h2>⭐ Featured Projects</h2>
 
-<table>
+<table width="100%">
 <tr>
-<td width="33%" align="center">
+<td>
+
 <h3>💗 VKeeps App</h3>
-<p>More Than an App.<br>A Better Digital Experience.</p>
-<b>Android Application</b><br><br>
-<a href="YOUR_LINK">View Project →</a>
-</td>
 
-<td width="33%" align="center">
-<h3>🔗 URL to QR Converter</h3>
-<p>Convert website URLs into QR codes.</p>
-<br>
-<a href="YOUR_LINK">View Project →</a>
-</td>
+<p>
+An Android application designed to provide
+a better and more convenient digital experience.
+</p>
 
-<td width="33%" align="center">
-<h3>🤖 Python AI Study Plan</h3>
-<p>A Python-based AI study planning project.</p>
-<br>
-<a href="YOUR_LINK">View Project →</a>
+<b>Tech Stack:</b> Android | Application Development
+
+<br><br>
+
+<a href="YOUR_PROJECT_LINK">🔗 View Project</a>
+
 </td>
 </tr>
 </table>
+
+<table width="100%">
+<tr>
+<td>
+
+<h3>🔗 URL to QR Code Converter</h3>
+
+<p>
+A tool that converts website URLs into
+scannable QR codes quickly and easily.
+</p>
+
+<b>Tech Stack:</b> Python | QR Code
+
+<br><br>
+
+<a href="YOUR_PROJECT_LINK">🔗 View Project</a>
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
+<h3>🤖 Python AI Study Plan</h3>
+
+<p>
+An AI-based study planning project
+designed to organize learning activities.
+</p>
+
+<b>Tech Stack:</b> Python | Ollama | Llama
+
+<br><br>
+
+<a href="YOUR_PROJECT_LINK">🔗 View Project</a>
+
+</td>
+</tr>
+</table>
+
+---
 
 <h2>🌐 Web Development</h2>
 
-<table>
+<table width="100%">
 <tr>
-<td width="33%" align="center">
+<td>
+
 <h3>🛒 Sample Shopping Page</h3>
-<p>A sample shopping webpage project.</p>
-<br>
-<a href="YOUR_LINK">View Project →</a>
+
+<p>
+A shopping webpage project focusing on
+clean layout and user-friendly design.
+</p>
+
+<b>Tech Stack:</b> HTML | CSS | JavaScript
+
+<br><br>
+
+<a href="YOUR_PROJECT_LINK">🔗 View Project</a>
+
 </td>
 </tr>
 </table>
 
+---
+
 <h2>📊 Data Analytics</h2>
 
-<table>
+<table width="100%">
 <tr>
-<td width="33%" align="center">
-<h3>🎬 Netflix Dashboard</h3>
-<p>Netflix data visualization and dashboard.</p>
-<br>
-<a href="YOUR_LINK">View Project →</a>
+<td>
+
+<h3>🎬 Netflix Data Analysis Dashboard</h3>
+
+<p>
+An interactive Power BI dashboard exploring
+Netflix movies, TV shows, genres, ratings
+and content distribution.
+</p>
+
+<b>Tech Stack:</b> Power BI | DAX | Data Analytics
+
+<br><br>
+
+<a href="https://github.com/VARSHALI-A/Netflix-Data-Analysis-PowerBI">
+🔗 View Project
+</a>
+
 </td>
 </tr>
 </table>
