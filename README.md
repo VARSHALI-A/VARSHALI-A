@@ -74,7 +74,7 @@ A sample shopping webpage project.
 
 **HTML | CSS | JavaScript**
 
-[View Project →](YOUR_LINK)
+[View Project →](https://github.com/VARSHALI-A/sample-shoppage)
 
 </details>
 
