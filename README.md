@@ -110,10 +110,6 @@ An interactive Netflix data visualization dashboard.
   ✨ More achievements coming soon!
 </p>
 
-### ✨ Unlocked Achievements
-- 🥳 YOLO
-- ⚡ Quickdraw
-
 ---
 ## 💫 My Motto
 
