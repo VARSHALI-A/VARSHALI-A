@@ -54,7 +54,7 @@ View Project →
 <td width="50%">
 <h3>🔗 URL to QR Code Converter</h3>
 <p>Convert website URLs into QR codes.</p>
-<a href="YOUR_QR_REPO_LINK">
+<a href="https://github.com/VARSHALI-A/url---to---qr---converter">
 View Project →
 </a>
 </td>
