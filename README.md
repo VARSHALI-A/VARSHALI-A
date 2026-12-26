@@ -101,8 +101,13 @@ An interactive Netflix data visualization dashboard.
 ---
 ## 🏆 GitHub Achievements
 
-  <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VARSHALI-A&theme=tokyonight" width="100%" />
+<p align="center">
+  <img src="https://img.shields.io/badge/YOLO-Unlocked-purple?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Quickdraw-Unlocked-blue?style=for-the-badge&logo=github" />
+</p>
+
+<p align="center">
+  ✨ More achievements coming soon!
 </p>
 
 ### ✨ Unlocked Achievements
