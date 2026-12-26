@@ -53,7 +53,7 @@ Convert website URLs into QR codes.
 
 **Python | QR Code**
 
-[View Project →](YOUR_LINK)
+[View Project →](https://github.com/VARSHALI-A/url---to---qr---converter)
 <hr>
 
 ### 🤖 Python AI Study Plan
