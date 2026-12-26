@@ -35,9 +35,6 @@
 <p align="center">
   Explore my work across different domains.
 </p>
-
-<hr>
-
 <details>
 <summary>⭐ Featured Projects</summary>
 
@@ -65,9 +62,6 @@ A Python-based AI study planning project.
 [View Project →](YOUR_LINK)
 
 </details>
-
-<hr>
-
 <details>
 <summary>🌐 Web Development</summary>
 
@@ -81,8 +75,6 @@ A sample shopping webpage project.
 [View Project →](YOUR_LINK)
 
 </details>
-
-<hr>
 
 <details>
 <summary>📊 Data Analytics</summary>
@@ -99,8 +91,6 @@ An interactive Netflix data visualization dashboard.
 </details>
 
 <hr>
-<hr>
-
 
 ## 📊 GitHub Statistics
 
