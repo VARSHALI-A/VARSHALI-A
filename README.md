@@ -61,7 +61,7 @@ A Python-based AI study planning project.
 
 **Python | Ollama | Llama**
 
-[View Project →](YOUR_LINK)
+[View Project →](https://github.com/VARSHALI-A/python-ai-study-plan)
 
 </details>
 <details>
