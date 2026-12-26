@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Varshali!
+# 👋 Hi, I'm Varshali
 
 ### Computer Science Student | Developer | Data Analytics Enthusiast
 
@@ -30,42 +30,8 @@
 [![Open Hacker Terminal](https://img.shields.io/badge/💻_Launch-Hacker_Terminal-00ff41?style=for-the-badge&logo=terminal)](https://varshali-a.github.io/VARSHALI-A/skills.html)
 
 ---
-<h1 align="center">📂 PROJECTS</h1>
 
-<p align="center">
-  Explore my projects across different domains.
-</p>
-
----
-
-<h2>⭐ Featured Projects</h2>
-
-<table width="100%">
-<tr>
-<td>
-
-<h3>💗 VKeeps App</h3>
-
-<p>
-An Android application designed to provide
-a better and more convenient digital experience.
-</p>
-
-<b>Tech Stack:</b> Android | Application Development
-
-<br><br>
-
-<a href="YOUR_PROJECT_LINK">🔗 View Project</a>
-
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td>
-
-<h3>🔗 URL to QR Code Converter</h3>
+ URL to QR Code Converter</h3>
 
 <p>
 A tool that converts website URLs into
@@ -130,30 +96,95 @@ clean layout and user-friendly design.
 
 ---
 
-<h2>📊 Data Analytics</h2>
+<h1 align="center">📂 MY PROJECTS</h1>
 
-<table width="100%">
-<tr>
-<td>
-
-<h3>🎬 Netflix Data Analysis Dashboard</h3>
-
-<p>
-An interactive Power BI dashboard exploring
-Netflix movies, TV shows, genres, ratings
-and content distribution.
+<p align="center">
+  <a href="#featured">⭐ Featured</a> &nbsp; | &nbsp;
+  <a href="#web">🌐 Web</a> &nbsp; | &nbsp;
+  <a href="#analytics">📊 Analytics</a>
 </p>
 
-<b>Tech Stack:</b> Power BI | DAX | Data Analytics
+<hr>
 
-<br><br>
+<!-- FEATURED PROJECTS -->
 
-<a href="https://github.com/VARSHALI-A/Netflix-Data-Analysis-PowerBI">
-🔗 View Project
-</a>
+<h2 id="featured">⭐ Featured Projects</h2>
 
-</td>
-</tr>
+<table width="100%">
+<tr><td>
+
+### 💗 VKeeps App
+Android application for a better digital experience.
+
+**Tech:** Android | Application Development
+
+[View Project →](YOUR_LINK)
+
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+
+### 🔗 URL to QR Code Converter
+Convert website URLs into scannable QR codes.
+
+**Tech:** Python | QR Code
+
+[View Project →](YOUR_LINK)
+
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+
+### 🤖 Python AI Study Plan
+AI-based study planning project.
+
+**Tech:** Python | Ollama | Llama
+
+[View Project →](YOUR_LINK)
+
+</td></tr>
+</table>
+
+<hr>
+
+<!-- WEB DEVELOPMENT -->
+
+<h2 id="web">🌐 Web Development</h2>
+
+<table width="100%">
+<tr><td>
+
+### 🛒 Sample Shopping Page
+A user-friendly shopping webpage.
+
+**Tech:** HTML | CSS | JavaScript
+
+[View Project →](YOUR_LINK)
+
+</td></tr>
+</table>
+
+<hr>
+
+<!-- ANALYTICS -->
+
+<h2 id="analytics">📊 Data Analytics</h2>
+
+<table width="100%">
+<tr><td>
+
+### 🎬 Netflix Data Analysis Dashboard
+Interactive Netflix data visualization dashboard.
+
+**Tech:** Power BI | DAX | Data Analytics
+
+[View Project →](https://github.com/VARSHALI-A/Netflix-Data-Analysis-PowerBI)
+
+</td></tr>
 </table>
 
 ---
