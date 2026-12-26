@@ -30,7 +30,7 @@
 [![Open Hacker Terminal](https://img.shields.io/badge/💻_Launch-Hacker_Terminal-00ff41?style=for-the-badge&logo=terminal)](https://varshali-a.github.io/VARSHALI-A/skills.html)
 
 ---
- <h1 align="center">📂 PROJECT SHOWCASE</h1>
+## 📂 PROJECT 
 
 <p align="center">
   Explore my work across different domains.
