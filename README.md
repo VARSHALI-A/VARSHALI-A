@@ -39,6 +39,12 @@
 
 ---
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=VARSHALI-A&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=VARSHALI-A&layout=compact&theme=tokyonight)
+
 ## 💫 My Motto
 
 "Dream Big. Build Bigger. Never Stop Learning."
