@@ -99,7 +99,17 @@ An interactive Netflix data visualization dashboard.
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=VARSHALI-A&layout=compact&theme=tokyonight)
 
 ---
+## 🏆 GitHub Achievements
 
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=VARSHALI-A&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+### ✨ Unlocked Achievements
+- 🥳 YOLO
+- ⚡ Quickdraw
+
+---
 ## 💫 My Motto
 
 "Dream Big. Build Bigger. Never Stop Learning."
