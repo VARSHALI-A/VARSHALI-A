@@ -101,8 +101,8 @@ An interactive Netflix data visualization dashboard.
 ---
 ## 🏆 GitHub Achievements
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VARSHALI-A&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=VARSHALI-A&theme=tokyonight" width="100%" />
 </p>
 
 ### ✨ Unlocked Achievements
