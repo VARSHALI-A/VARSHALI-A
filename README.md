@@ -1,6 +1,6 @@
 # 👋 Hi, I'm <div align="center">
 
-<img src="assets/varshali-galaxy.svg" width="100%" />
+<img src="/varshali-galaxy.svg" width="100%" />
 
 </div>
 
