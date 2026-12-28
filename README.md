@@ -98,8 +98,6 @@ An interactive Netflix data visualization dashboard.
 
 ## 📊 GitHub Statistics
 
-## 📊 GitHub Statistics
-
 <table>
 <tr>
 <td width="60%" align="center">
@@ -115,6 +113,7 @@ An interactive Netflix data visualization dashboard.
 </tr>
 </table>
 ---
+
 ## 🏆 GitHub Achievements
 
 <p align="center">
