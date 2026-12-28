@@ -1,10 +1,9 @@
-# 👋 Hi, I'm 
-
 <div align="center">
   <img src="./name (2).svg"
        width="100%"
        alt="VARSHALI Cinematic Animation"/>
 </div>
+
 ### Computer Science Student | Developer | Data Analytics Enthusiast
 
 💜 Dream • Code • Create • Innovate
@@ -13,7 +12,8 @@
 
 ---
 <div align="center">
-<img src="./file_00000000911482088636749f24171a1b.gif" >
+<img src="./file_00000000911482088636749f24171a1b.gif"
+width= >
 </div>
 
 ## 👩‍💻 About Me
