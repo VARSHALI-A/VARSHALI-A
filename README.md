@@ -1,4 +1,8 @@
-# 👋 Hi, I'm Varshali
+# 👋 Hi, I'm <div align="center">
+
+<img src="assets/varshali-galaxy.svg" width="100%" />
+
+</div>
 
 ### Computer Science Student | Developer | Data Analytics Enthusiast
 
