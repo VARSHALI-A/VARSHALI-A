@@ -111,11 +111,6 @@ An interactive Netflix data visualization dashboard.
 </tr>
 </table>
 
-<h2 align="center">🐍 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/VARSHALI-A/VARSHALI-A/output/github-contribution-grid-snake-dark.svg" width="100%">
-</p>
 
 ---
 
@@ -136,4 +131,11 @@ An interactive Netflix data visualization dashboard.
 "Dream Big. Build Bigger. Never Stop Learning."
 
 ---
+
+
+<h2 align="center">🐍 Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/VARSHALI-A/VARSHALI-A/output/github-contribution-grid-snake-dark.svg" width="100%">
+</p>
 
