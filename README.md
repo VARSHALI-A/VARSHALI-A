@@ -13,7 +13,7 @@
 ---
 <div align="center">
 <img src="./file_00000000911482088636749f24171a1b.gif"
-width= >
+width="180" >
 </div>
 
 ## 👩‍💻 About Me
