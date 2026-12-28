@@ -1,5 +1,10 @@
-# 👋 Hi, I'm Varshali
+# 👋 Hi, I'm 
 
+<div align="center">
+  <img src="./name(2).svg"
+       width="100%"
+       alt="VARSHALI Cinematic Animation"/>
+</div>
 ### Computer Science Student | Developer | Data Analytics Enthusiast
 
 💜 Dream • Code • Create • Innovate
