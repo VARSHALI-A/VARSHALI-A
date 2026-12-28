@@ -98,12 +98,22 @@ An interactive Netflix data visualization dashboard.
 
 ## 📊 GitHub Statistics
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=VARSHALI-A&layout=compact&theme=tokyonight)
+## 📊 GitHub Statistics
 
-<div align="right">
-<img src="./file_00000000911482088636749f24171a1b.gif"
-width="180" >
-</div>
+<table>
+<tr>
+<td width="60%" align="center">
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=VARSHALI-A&layout=compact&theme=tokyonight" width="100%">
+
+</td>
+<td width="40%" align="center">
+
+<img src="./file_00000000911482088636749f24171a1b.gif" width="180">
+
+</td>
+</tr>
+</table>
 ---
 ## 🏆 GitHub Achievements
 
