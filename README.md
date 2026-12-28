@@ -4,11 +4,9 @@
        alt="VARSHALI Cinematic Animation"/>
 </div>
 
-### Computer Science Student | Developer | Data Analytics Enthusiast
 
        Dream • Code • Create • Innovate
 
-</div>
 
 ---
 
@@ -112,6 +110,7 @@ An interactive Netflix data visualization dashboard.
 </td>
 </tr>
 </table>
+
 ---
 
 ## 🏆 GitHub Achievements
