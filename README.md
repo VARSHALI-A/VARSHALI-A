@@ -6,7 +6,7 @@
 
 ### Computer Science Student | Developer | Data Analytics Enthusiast
 
-💜 Dream • Code • Create • Innovate
+       Dream • Code • Create • Innovate
 
 </div>
 
