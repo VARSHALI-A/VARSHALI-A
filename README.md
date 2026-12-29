@@ -1,6 +1,4 @@
-<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=CREATIVE+TECH+EXPLORER;CODE+%7C+ANALYSE+%7C+INNOVATE;WELCOME+TO+MY+GITHUB+PROFILE" />
 
 <br>
 <div align="center">
@@ -9,7 +7,9 @@
        alt="VARSHALI Cinematic Animation"/>
 </div>
 
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+GITHUB+PROFILE" />
 
        Dream • Code • Create • Innovate
 
