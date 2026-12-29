@@ -129,7 +129,7 @@ An interactive Netflix data visualization dashboard.
 ---
 ## 💫 My Motto
 
-"Dream Big. Build Bigger. Never Stop Learning."
+Dream Big • Build Bigger • Never Stop Learning
 
 ---
 
