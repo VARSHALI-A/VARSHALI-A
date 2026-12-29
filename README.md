@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="./name (2).svg"
        width="100%"
@@ -8,7 +7,7 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+GITHUB+PROFILE" />
-
+</div>
        
 ---
 
