@@ -1,4 +1,4 @@
-9<div align="center">
+<div align="center">
   <img src="./name (2).svg"
        width="100%"
        alt="VARSHALI Cinematic Animation"/>
@@ -147,7 +147,7 @@ An interactive Netflix data visualization dashboard.
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=&00FF41height=8&section=header">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=&00FF41&height=8&section=header">
 
 <br>
 
