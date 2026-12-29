@@ -145,10 +145,5 @@ An interactive Netflix data visualization dashboard.
       Dream • Code • Create • Innovate
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=050B14&height=8&section=header">
 
-<br>
-
-</div>
-
----
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=Don't+Forgot+To+Star+My+Repo" />
