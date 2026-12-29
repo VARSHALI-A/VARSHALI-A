@@ -1,6 +1,4 @@
 
-
-<br>
 <div align="center">
   <img src="./name (2).svg"
        width="100%"
