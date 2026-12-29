@@ -147,7 +147,7 @@ An interactive Netflix data visualization dashboard.
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=#00FF41&height=8&section=header">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=#00ff41&height=8&section=header">
 
 <br>
 
