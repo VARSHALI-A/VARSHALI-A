@@ -143,8 +143,6 @@ An interactive Netflix data visualization dashboard.
 
 <div align="center">
 
-<h1>⚡ VARSHALI.exe</h1>
-
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=CREATIVE+TECH+EXPLORER;CODE+%7C+ANALYSE+%7C+INNOVATE;WELCOME+TO+MY+DIGITAL+WORLD" />
 
 <br>
@@ -153,31 +151,6 @@ An interactive Netflix data visualization dashboard.
 
 <br>
 
-`[ SYSTEM ONLINE ]` &nbsp; ` [ ACCESS GRANTED ]`
-
-### I DON'T JUST WRITE CODE.
-### I CREATE POSSIBILITIES.
-
 </div>
 
 ---
-
-## 🖥️ SYSTEM TERMINAL
-
-```python
-class Varshali:
-
-    def __init__(self):
-        self.name = "Varshali"
-        self.role = "Creative Tech Explorer"
-        self.interests = [
-            "Software Development",
-            "Data Analytics",
-            "Artificial Intelligence"
-        ]
-
-    def mission(self):
-        return "Dream. Code. Create. Innovate."
-
-user = Varshali()
-print(user.mission())
