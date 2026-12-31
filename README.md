@@ -106,8 +106,13 @@ An interactive Netflix data visualization dashboard.
 </td>
 <td width="40%" align="center">
 
-<img src="./file_00000000911482088636749f24171a1b.gif" width="180">
+  <h2> 👩‍💻 Meet My Coding Buddy </h2>
 
+  <img
+    src="https://octodex.github.com/images/femalecodertocat.png"
+    width="180"
+    alt="Femalecodertocat"
+  />
 </td>
 </tr>
 </table>
