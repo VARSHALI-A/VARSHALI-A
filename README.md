@@ -108,7 +108,7 @@ An interactive Netflix data visualization dashboard.
   <img
     src="https://octodex.github.com/images/inspectocat.png"
     width="180"
-    alt="Femalecodertocat"
+    alt="Inspectocat"
   />
 </td>
 </tr>
